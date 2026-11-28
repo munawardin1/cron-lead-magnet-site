@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cron Meta Lead Manager</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Cron Meta Lead Manager puts every WhatsApp chat from your Meta ads in one inbox, shows the exact ad behind each chat, and tells Meta which chats became customers.">
+<meta name="description" content="Cron Meta Lead Manager puts every lead from your Meta ads in one inbox: WhatsApp, Messenger, Instagram DMs and Lead Forms. It shows the ad behind each chat, lets your team reply and call from one screen, and tells Meta which leads became customers.">
 <link rel="icon" href="img/cron-star.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -436,6 +436,16 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>
+<style>
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 900px; margin: 0 auto; }
+.phones figure { margin: 0; display: grid; gap: 14px; justify-items: center; }
+.phones img { width: 100%; max-width: 270px; height: auto; border-radius: 34px; border: 8px solid var(--ink); background: var(--ink); box-shadow: 0 24px 50px -24px rgba(14, 26, 19, 0.45); }
+.phones figcaption { font-family: var(--label); font-size: 14px; letter-spacing: 0.02em; color: var(--muted); text-align: center; }
+@media (max-width: 680px) {
+  .phones { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .phones img { max-width: 260px; }
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -469,15 +479,15 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow">WhatsApp lead manager for Meta ads</span>
+        <span class="eyebrow">One inbox for every Meta ad lead</span>
         <h1>Show your ads to people who <span class="accent">actually buy.</span></h1>
-        <p class="hero-sub">Most ads are shown to anyone who might click. Cron Meta Lead Manager follows every WhatsApp chat from your ads to the final sale, then tells Meta exactly who bought. Meta learns what your real customers look like, and spends your budget finding more people like them.</p>
+        <p class="hero-sub">Most ads are shown to anyone who might click. Cron Meta Lead Manager follows every lead from your ads, on WhatsApp, Messenger, Instagram and Lead Forms, to the final sale, then tells Meta exactly who bought. Meta learns what your real customers look like, and spends your budget finding more people like them.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#contact">Book a free demo</a>
           <a class="btn btn-ghost" href="#tour">See the product tour</a>
         </div>
         <div class="hero-note">
-          <span><svg><use href="#tick"/></svg>Click-to-WhatsApp ads</span>
+          <span><svg><use href="#tick"/></svg>WhatsApp, Messenger, Instagram, Lead Forms</span>
           <span><svg><use href="#tick"/></svg>Meta Conversions API</span>
           <span><svg><use href="#tick"/></svg>Official WhatsApp Business API</span>
         </div>
@@ -566,39 +576,54 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Everything else you get</span>
-        <h2>Built to help your team <span class="accent">close WhatsApp leads.</span></h2>
-        <p>Simple enough for a salesman to use on day one. Detailed enough for the owner to see where every dirham goes.</p>
+        <h2>Built to help your team <span class="accent">close every lead.</span></h2>
+        <p>Simple enough for a salesman to use on day one. Detailed enough for the owner to see where every rupee and dirham goes.</p>
       </div>
       <div class="features">
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
-          <h3>One inbox for every number</h3>
-          <p>All your WhatsApp numbers in one place. Filter by status, by number, or show only leads that came from ads.</p>
+          <h3>One inbox for every channel</h3>
+          <p>WhatsApp, Facebook Messenger, Instagram DMs and Lead Form leads in one list. Filter by channel, by stage, or only leads from ads.</p>
         </div>
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span>
-          <h3>The exact ad on every chat</h3>
-          <p>See the ad headline, ad ID and campaign on each lead, so you know what the customer saw before they wrote.</p>
+          <h3>The ad on top of every chat</h3>
+          <p>Each lead opens with the ad the customer tapped: its picture, headline and text. Your salesman knows what they want before saying hello.</p>
         </div>
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></span>
           <h3>Teach Meta who buys</h3>
-          <p>Lead, QualifiedLead, Schedule and Purchase events go to Meta automatically, with the sale value. Better data, better ads.</p>
+          <p>Lead, qualified, visit and purchase events go to Meta automatically, with the sale value, for every channel. Better data, better ads.</p>
+        </div>
+        <div class="feature">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+          <h3>Call from the dashboard</h3>
+          <p>Voice and video calls on Messenger and WhatsApp, and a call link for Instagram. Calls ring the salesman who owns the chat, on any device.</p>
+        </div>
+        <div class="feature">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+          <h3>Works like WhatsApp on your phone</h3>
+          <p>A phone layout your team already knows: chats, photos, voice notes and documents, with a progress ring while files send.</p>
         </div>
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></span>
-          <h3>Fair lead sharing</h3>
-          <p>New leads go to salesmen who are available. Admins can reassign any chat, and nobody holds a lead forever.</p>
+          <h3>Every salesman owns his leads</h3>
+          <p>New leads go to the salesmen who are online. The one who replies owns the chat, admins can move it, and leads stay with the business when someone leaves.</p>
         </div>
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>
           <h3>Instant new-lead alerts</h3>
-          <p>A sound and a desktop notification the moment a lead writes. Fast replies win the order.</p>
+          <p>A sound and a notification the moment a lead writes. Fast replies win the order.</p>
         </div>
         <div class="feature">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
-          <h3>Reports for every salesman</h3>
-          <p>Leads, qualified, won and revenue by WhatsApp number and by salesman, for any date range.</p>
+          <h3>Cost per real sale, per ad</h3>
+          <p>Ad spend from Meta next to your real sales: cost per lead, cost per sale and return on spend for every ad. Stop paying for ads that only bring chats.</p>
+        </div>
+        <div class="feature">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></span>
+          <h3>Lead Form answers in the chat</h3>
+          <p>Instant Form leads arrive with every answer they gave. Call or WhatsApp them in one tap, then mark the stage like any other lead.</p>
         </div>
       </div>
     </div>
@@ -623,7 +648,7 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
           <span class="n">2</span>
           <h3>Tick your Page</h3>
           <div class="ui"><span class="chk"><svg viewBox="0 0 24 24"><use href="#tick"/></svg></span>Noor Living Interiors</div>
-          <p>Choose the Facebook Page your WhatsApp ads run from.</p>
+          <p>Choose your Pages, then switch on Messenger, Instagram and Lead Forms for each one.</p>
         </div>
         <div class="tap">
           <span class="n">3</span>
@@ -657,7 +682,7 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
       <div class="section-head center">
         <span class="eyebrow">Product tour</span>
         <h2>Take a look at <span class="accent">every screen.</span></h2>
-        <p>These are the real screens of Cron Meta Lead Manager, filled with a sample furniture business in Dubai. Use the arrows, the dots, or swipe.</p>
+        <p>These are the real screens of Cron Meta Lead Manager, filled with a sample furniture business. Use the arrows, the dots, or swipe.</p>
       </div>
       <div class="tour-shell on-dark">
         <div class="slider" id="slider" role="region" aria-roledescription="carousel" aria-label="Product screens">
@@ -665,11 +690,11 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
           <span class="sticker s2" aria-hidden="true">Real screens</span>
           <div class="card">
             <div class="card-top">
-              <span class="card-cat" id="s-cat">Setup</span>
-              <span class="card-title" id="s-title">Setup guide</span>
-              <span class="card-count" id="s-count" aria-live="polite">1 / 8</span>
+              <span class="card-cat" id="s-cat">Conversation</span>
+              <span class="card-title" id="s-title">Chat with the ad on top</span>
+              <span class="card-count" id="s-count" aria-live="polite">1 / 11</span>
             </div>
-            <div class="card-img"><img id="s-img" src="img/tour/setup.png" alt="" width="1440" height="900"></div>
+            <div class="card-img"><img id="s-img" src="img/tour/chat.webp" alt="" width="1440" height="900"></div>
             <div class="card-cap">
               <p id="s-desc"></p>
               <ul id="s-points"></ul>
@@ -685,6 +710,22 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
         <div class="thumbs" id="thumbs"></div>
       </div>
       <p class="tour-note">Sample business, names and numbers. No real customer chats are shown.</p>
+    </div>
+  </section>
+
+  <!-- On the phone -->
+  <section class="band-sand" id="mobile">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">On every phone</span>
+        <h2>Your team already <span class="accent">knows how to use it.</span></h2>
+        <p>On a phone it looks and works like WhatsApp: chats, the ad on top, voice notes, calls and reports. No training needed.</p>
+      </div>
+      <div class="phones">
+        <figure><img src="img/tour/m-list.webp" alt="Chat list on a phone" loading="lazy" width="390" height="844"><figcaption>Every lead, every channel</figcaption></figure>
+        <figure><img src="img/tour/m-chat.webp" alt="A chat on a phone with the ad on top" loading="lazy" width="390" height="844"><figcaption>The ad they tapped, on top</figcaption></figure>
+        <figure><img src="img/tour/m-reports.webp" alt="Reports on a phone" loading="lazy" width="390" height="844"><figcaption>Sales and cost per ad</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -733,16 +774,16 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
           </div>
         </div>
         <div class="up">
-          <span class="tag">Instagram Direct</span>
-          <h3>Leads from Instagram DMs</h3>
-          <p>Track ads that open an Instagram Direct chat, in the same inbox and the same reports as WhatsApp.</p>
-          <ul class="ticks"><li><svg><use href="#tick"/></svg>One inbox for both</li><li><svg><use href="#tick"/></svg>Revenue per Instagram ad</li></ul>
+          <span class="tag">Official WhatsApp sign-up</span>
+          <h3>Connect your WhatsApp number in one click</h3>
+          <p>Sign up your number on Meta's official WhatsApp Business Platform straight from the dashboard. No QR code, no waiting.</p>
+          <ul class="ticks"><li><svg><use href="#tick"/></svg>Meta's own sign-up window</li><li><svg><use href="#tick"/></svg>Reply from the dashboard</li></ul>
         </div>
         <div class="up">
-          <span class="tag">Phone + dashboard</span>
-          <h3>WhatsApp app and Cron together</h3>
-          <p>Keep the WhatsApp Business app on your phone and use Cron Meta Lead Manager on the same number at the same time.</p>
-          <ul class="ticks"><li><svg><use href="#tick"/></svg>Reply from either one</li><li><svg><use href="#tick"/></svg>Photos and voice notes too</li></ul>
+          <span class="tag">Mobile app</span>
+          <h3>Install it on your phone</h3>
+          <p>Add Cron Meta Lead Manager to your home screen like an app, with push notifications for new leads and calls.</p>
+          <ul class="ticks"><li><svg><use href="#tick"/></svg>New-lead notifications</li><li><svg><use href="#tick"/></svg>Calls ring on the phone</li></ul>
         </div>
       </div>
     </div>
@@ -753,8 +794,8 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Who it's for</span>
-        <h2>Built for businesses that <span class="accent">sell on WhatsApp.</span></h2>
-        <p>If your ads say "Send WhatsApp message" and your team closes the sale in the chat, Cron Meta Lead Manager is for you.</p>
+        <h2>Built for businesses that <span class="accent">sell in chats.</span></h2>
+        <p>If your ads start a chat on WhatsApp, Messenger or Instagram, or collect leads with a form, and your team closes the sale in the chat, Cron Meta Lead Manager is for you.</p>
       </div>
       <div class="industries">
         <span class="industry">Furniture &amp; interiors</span>
@@ -771,7 +812,7 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
         <div class="before">
           <h3>Without Cron Meta Lead Manager</h3>
           <ul>
-            <li><svg><use href="#cross"/></svg>Leads sit on five different phones</li>
+            <li><svg><use href="#cross"/></svg>Leads sit on five phones and three apps</li>
             <li><svg><use href="#cross"/></svg>No idea which ad brought the sale</li>
             <li><svg><use href="#cross"/></svg>Meta optimises for chats, not buyers</li>
             <li><svg><use href="#cross"/></svg>A salesman leaves and his leads leave too</li>
@@ -831,7 +872,9 @@ form.demo input:focus, form.demo select:focus { outline: none; border-color: var
         <details><summary>How does Meta learn from my sales?</summary><p>When a salesman marks a lead as Qualified, Visit booked or Won, Cron Meta Lead Manager sends that event to your Meta dataset through the Conversions API, linked to the ad the customer clicked. Meta then uses these real results to show your ads to similar people.</p></details>
         <details><summary>How long does setup take?</summary><p>The setup itself is a few taps and usually under an hour on a call with us. Before that, Meta checks your business, which can take a few days.</p></details>
         <details><summary>Is my customer data safe?</summary><p>Each business has its own separate workspace, and only your team can log in to it. We never sell or share your data. For full separation, the Dedicated plan runs on its own server.</p></details>
-        <details><summary>Does it work with Instagram ads?</summary><p>Yes, when the ad's button opens WhatsApp. Facebook and Instagram ads that use "Send WhatsApp message" are tracked the same way. Ads that open Instagram Direct are coming soon.</p></details>
+        <details><summary>Which ads and channels does it work with?</summary><p>Facebook and Instagram ads that open a WhatsApp chat, a Messenger chat or an Instagram DM, and ads with Instant Forms (Lead Forms). All of them land in the same inbox and the same reports, and every result goes back to Meta.</p></details>
+        <details><summary>Does it work on a phone?</summary><p>Yes. On a phone it looks and works like WhatsApp, so your salesmen need no training. Chats, photos, voice notes, calls and reports all work on the phone and on a computer.</p></details>
+        <details><summary>Can we call customers from the dashboard?</summary><p>Yes. Messenger supports voice and video calls, WhatsApp on the official API supports voice calls, and Instagram customers get a call link. A call rings the salesman who owns that chat.</p></details>
         <details><summary>Which countries and languages do you support?</summary><p>Any country where WhatsApp ads run, including the UAE, Saudi Arabia, the wider Gulf, the UK and Pakistan. Chats can be in Arabic, English, Urdu or any other language, and reports use your own currency.</p></details>
         <details><summary>Is Cron Meta Lead Manager made by Meta?</summary><p>No. Cron Meta Lead Manager is built by Cron Technologies and works with Meta's official tools, the WhatsApp Business API and the Conversions API.</p></details>
       </div>
@@ -948,30 +991,36 @@ document.querySelectorAll('[data-app]').forEach(a => { a.href = APP_URL + a.data
 })();
 
 const SCREENS = [
-  { id: 'setup', cat: 'Setup', title: 'Setup guide', short: 'Setup',
-    desc: 'Your first screen. Each step ticks itself when it is really done, so you always know what is left.',
-    points: ['Connect WhatsApp', 'Connect Facebook', 'Pick a dataset', 'Add your team', 'Go live'] },
-  { id: 'inbox', cat: 'Overview', title: 'Lead inbox', short: 'Inbox',
-    desc: 'All WhatsApp chats from every number in one list. Leads from ads carry a From ad badge and the ad they clicked.',
-    points: ['Waiting leads show in red', 'Filter by status or number', 'Search by name or phone'] },
-  { id: 'chat', cat: 'Conversation', title: 'Chat and lead panel', short: 'Chat',
-    desc: 'The full conversation on the left. On the right: the lead stage, who is handling it, the ad it came from, and what was sent to Meta.',
-    points: ['One tap marks the stage', 'Exact ad and campaign', 'Full history'] },
-  { id: 'reports', cat: 'Insights', title: 'Reports', short: 'Reports',
-    desc: 'Leads, qualified, won and revenue for any dates. Compare ads, WhatsApp numbers and salesmen side by side.',
-    points: ['Revenue per ad', 'Your own currency', 'Every event sent to Meta'] },
+  { id: 'chat', cat: 'Conversation', title: 'Chat with the ad on top', short: 'Chat',
+    desc: 'Every lead from an ad opens with the ad they tapped: picture, headline and text. Photos, voice notes and documents work like WhatsApp.',
+    points: ['Ad picture and text', 'Photos and voice notes', 'Saved replies in one tap'] },
+  { id: 'inbox', cat: 'Overview', title: 'One inbox, every channel', short: 'Inbox',
+    desc: 'WhatsApp, Messenger, Instagram and Lead Forms in one list. Each chat shows its channel, its ad tag and how many messages are waiting.',
+    points: ['Filter by channel or stage', 'Unread counts', 'Search by name or phone'] },
+  { id: 'form', cat: 'Lead Forms', title: 'Lead Form leads', short: 'Forms',
+    desc: 'Instant Form leads arrive with the ad and every answer. Call or WhatsApp them in one tap.',
+    points: ['All form answers', 'The ad behind the form', 'Call or WhatsApp in one tap'] },
+  { id: 'call', cat: 'Calls', title: 'Calls in the dashboard', short: 'Calls',
+    desc: 'Customers call from Messenger, WhatsApp or an Instagram call link, and it rings the salesman who owns the chat. Answer on a computer or a phone.',
+    points: ['Voice and video', 'Rings the right salesman', 'Works in the browser'] },
+  { id: 'reports', cat: 'Insights', title: 'Cost per real sale', short: 'Reports',
+    desc: 'Ad spend from Meta next to your real sales. See cost per lead, cost per sale and return on spend for every ad, channel and salesman.',
+    points: ['Cost per sale per ad', 'Revenue in your currency', 'Every event sent to Meta'] },
   { id: 'my', cat: 'People', title: 'My work', short: 'My work',
-    desc: 'Each salesman sees their open chats and what they did. Admins can open the same view for anyone.',
+    desc: 'Each salesman sees his open chats and what he did. Admins can open the same view for anyone.',
     points: ['Open chats', 'Leads won', 'Sales value per person'] },
+  { id: 'meta', cat: 'Meta', title: 'Pages and channels', short: 'Meta',
+    desc: 'Log in with Facebook, choose your Pages, and switch on Messenger, Instagram and Lead Forms per Page. Each Page reports to its own dataset.',
+    points: ['Channels on per Page', 'Test mode first', 'Several brands'] },
   { id: 'numbers', cat: 'WhatsApp', title: 'WhatsApp numbers', short: 'Numbers',
     desc: 'Connect and name each WhatsApp number, see if it is online, and choose which Meta dataset it reports to.',
     points: ['Official API and linked phones', 'Live status per line', 'Reconnect in a click'] },
-  { id: 'meta', cat: 'Meta', title: 'Meta and datasets', short: 'Meta',
-    desc: 'Log in with Facebook, choose your Pages, and link each one to its dataset. Start in test mode, then go live.',
-    points: ['Test mode first', 'Connection check', 'Several brands'] },
   { id: 'team', cat: 'Team', title: 'Your team', short: 'Team',
     desc: 'Add salesmen and admins, see who is available, and switch a login off when someone leaves. Their chats stay with you.',
-    points: ['Salesman and admin roles', 'Available or away', 'Open chats per person'] },
+    points: ['Salesman and admin roles', 'Available or away', 'Your own logo'] },
+  { id: 'setup', cat: 'Setup', title: 'Setup guide', short: 'Setup',
+    desc: 'Each step ticks itself when it is really done, so you always know what is left.',
+    points: ['Connect WhatsApp', 'Connect Facebook', 'Pick a dataset', 'Add your team'] },
 ];
 
 let cur = 0;
@@ -984,7 +1033,7 @@ SCREENS.forEach((s, i) => {
   dots.appendChild(d);
   const t = document.createElement('button');
   t.className = 'thumb'; t.setAttribute('aria-label', 'Show ' + s.title);
-  t.innerHTML = '<img src="img/tour/' + s.id + '.png" alt="" loading="lazy"><span>' + s.short + '</span>';
+  t.innerHTML = '<img src="img/tour/' + s.id + '.webp" alt="" loading="lazy"><span>' + s.short + '</span>';
   t.addEventListener('click', () => go(i));
   thumbs.appendChild(t);
 });
@@ -1001,7 +1050,7 @@ function render() {
 }
 function go(i) {
   cur = (i + SCREENS.length) % SCREENS.length;
-  const src = 'img/tour/' + SCREENS[cur].id + '.png';
+  const src = 'img/tour/' + SCREENS[cur].id + '.webp';
   img.classList.add('fading');
   setTimeout(() => { img.src = src; }, 180);
   render();
@@ -1024,7 +1073,7 @@ $('slider').addEventListener('touchend', e => {
   sx = null;
 });
 render();
-SCREENS.forEach(s => { const p = new Image(); p.src = 'img/tour/' + s.id + '.png'; });
+SCREENS.forEach(s => { const p = new Image(); p.src = 'img/tour/' + s.id + '.webp'; });
 
 // Header: border on scroll, mobile menu.
 const header = document.querySelector('.site-header');
